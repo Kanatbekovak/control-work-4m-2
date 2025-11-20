@@ -1,0 +1,23 @@
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+ #block {
+    width: 200px;
+    height: 200px;
+    background-color: #9712d4;
+    display: block; 
+    margin-bottom: 10px;
+}
+#blockButton {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+#popo {
+    font-size: 40px;
+    font-weight: bold;
+}
